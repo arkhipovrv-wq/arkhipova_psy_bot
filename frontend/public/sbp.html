@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex, nofollow">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>Оплата через СБП</title>
+  <style>
+    body { margin: 0; color: #1f2724; background: #f5f7f5; font: 16px/1.55 system-ui, sans-serif; }
+    main { max-width: 30rem; margin: 12vh auto 0; padding: 1.5rem; }
+    h1 { margin: 0 0 1rem; font-size: 1.65rem; line-height: 1.2; }
+    a { display: inline-block; padding: .8rem 1.1rem; border-radius: .65rem; color: white; background: #245d46; font-weight: 600; text-decoration: none; }
+    a:focus-visible { outline: .2rem solid #245d46; outline-offset: .25rem; }
+    a[hidden] { display: none; }
+    p { margin: 1rem 0 0; max-width: 27rem; }
+  </style>
+  <script src="/sbp.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Оплата через СБП</h1>
+    <a id="bank-app" hidden>Открыть приложение банка</a>
+    <p id="help">Вернитесь к заказу в Telegram и снова выберите банк.</p>
+  </main>
+</body>
+</html>
