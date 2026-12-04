@@ -9,6 +9,12 @@
 
 # SPA: любой путь отдаёт index.html (на случай прямых ссылок)
 [[redirects]]
+  from = "/sbp-order/*"
+  to = "https://alexa-psy.89-124-93-46.sslip.io/sbp-order/:splat"
+  status = 200
+  force = true
+
+[[redirects]]
   from = "/*"
   to = "/index.html"
   status = 200
